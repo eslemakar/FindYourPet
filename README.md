@@ -9,7 +9,4 @@ I also integrated a map using Leaflet.js, which visualizes the location where th
 Through this project, I was able to strengthen my understanding of React’s core concepts while also bringing my own app idea to life.
 # GIF
 
-![ezgif-2aa57f2a67c1c5](https://github.com/user-attachments/assets/f96be664-269d-4b9b-bf74-d1839197c60d)
-# Animals_app_2
-# Animals_app_2
-# FindYourPet
+![496840553-f96be664-269d-4b9b-bf74-d1839197c60d](https://github.com/user-attachments/assets/7c075892-c728-4ac7-bc06-a8beefeec18e)
